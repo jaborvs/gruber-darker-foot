@@ -41,6 +41,8 @@ Gruber Darker has no cyan and no bright variants of green, yellow, blue or magen
 
 - [gruber-darker-omp](https://github.com/jaborvs/gruber-darker-omp): the same palette for the omp coding agent.
 - [gruber-minimal-obsidian](https://github.com/jaborvs/gruber-minimal-obsidian): a minimal Obsidian theme on the same palette.
+- [gruber-darker-sway](https://github.com/jaborvs/gruber-darker-sway): the same palette for sway window borders and the swaybar.
+- [gruber-darker-waybar](https://github.com/jaborvs/gruber-darker-waybar): the same palette for Waybar.
 
 ## Credits
 
